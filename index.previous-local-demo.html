@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ff7897">
+  <meta name="description" content="Локальная демонстрационная копия лендинга GymTeam с адаптивной версткой и интерактивными эффектами.">
+  <title>ТОП-5 программ — локальная демонстрация</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="purchase-toast" id="purchaseToast" aria-live="polite">
+    <span class="purchase-avatar">НВ</span>
+    <span><b id="purchaseName">Имя Ф.</b><small>купила набор программ</small><em id="purchaseMeta">7 минут назад · Москва</em></span>
+  </div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="В начало">GYMTEAM <span>× USMANOVA</span></a>
+    <nav class="topnav" aria-label="Навигация по странице">
+      <a href="#programs">Программы</a>
+      <a href="#results">Результаты</a>
+      <a href="#about">О Кате</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <button class="button button-small js-open-checkout">Забрать набор</button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-pad">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="dot"></span> Летняя распродажа · скидка 91%</div>
+          <h1>Верните себе<br><span>тело, в котором</span><br>вам хорошо</h1>
+          <p class="hero-lead">5 легендарных программ Кати Усмановой, пересобранные под вашу жизнь. Дома, по 20–30 минут, а заботу о питании мы берём на себя.</p>
+          <div class="hero-actions">
+            <button class="button button-large js-scroll-form">Узнать подробнее <span>→</span></button>
+            <span class="hero-note">Старт сразу после оплаты<br>Доступ на 6 месяцев</span>
+          </div>
+          <div class="vpn-note">Для стабильной работы исходного сайта рекомендуется отключать VPN</div>
+          <div class="countdown-wrap">
+            <span>До конца распродажи осталось:</span>
+            <div class="countdown" data-countdown-hours="10">
+              <div><b data-days>00</b><small>дней</small></div><i>:</i>
+              <div><b data-hours>00</b><small>часов</small></div><i>:</i>
+              <div><b data-minutes>00</b><small>минут</small></div><i>:</i>
+              <div><b data-seconds>00</b><small>секунд</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal reveal-delay">
+          <div class="hero-badge badge-one">20–30 минут</div>
+          <div class="hero-badge badge-two">дома</div>
+          <img src="assets/images/hero.png" alt="Спортивная девушка рядом с розовой боксёрской грушей">
+          <span class="hero-outline-text">TOP 5</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="why section-pad">
+      <div class="wrap">
+        <h2 class="section-title reveal">Если раньше не получалось,<br><span>дело не в вас</span></h2>
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <span class="card-number">01</span>
+            <h3>Оставили проверенную базу</h3>
+            <p>Программы, которые прошли сотни тысяч учениц, сохранили свою логику и последовательность.</p>
+          </article>
+          <article class="why-card why-card-accent reveal reveal-delay">
+            <span class="card-number">02</span>
+            <h3>Убрали всё, что вызывает стресс</h3>
+            <p>Больше не нужно выбирать между собой, семьёй и работой. Планирование и рутину мы забираем на себя.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Цена действует только в дни распродажи ✦</span><span>Цена действует только в дни распродажи ✦</span><span>Цена действует только в дни распродажи ✦</span><span>Цена действует только в дни распродажи ✦</span>
+      </div>
+    </div>
+
+    <section class="programs section-pad" id="programs">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="kicker">Полный комплект</p>
+            <h2 class="section-title">Заберите сразу пять программ<br><span>под всё тело</span></h2>
+          </div>
+          <p class="section-intro">Не одна задача, а полный комплект. Живот, ягодицы, целлюлит, лишний вес, общая стройность. Миксуйте между собой и занимайтесь тем, что хочется именно сегодня.</p>
+        </div>
+
+        <div class="program-deck" data-slider>
+          <button class="slider-arrow slider-prev" data-prev aria-label="Предыдущая программа">←</button>
+          <div class="program-track" data-track>
+            <article class="program-card reveal">
+              <img src="assets/images/program-slim.png" alt="Марафон Стройность 1.0">
+              <div class="program-body"><div><span>21 день</span><span>без инвентаря</span></div><h3>Стройность 1.0</h3><p>Минус размер, подтянутые руки, живот и ноги. Понятное питание, которое легко продолжать.</p><button class="program-more" type="button">Как всё устроено</button><div class="program-details"><p>Ежедневные тренировки по 20–40 минут. Подходит для старта с нуля.</p></div></div>
+            </article>
+            <article class="program-card reveal reveal-delay">
+              <img src="assets/images/program-fatburn.png" alt="Курс Жиросжигающий">
+              <div class="program-body"><div><span>7 недель</span><span>дом или зал</span></div><h3>Жиросжигающий</h3><p>Уходит жир, появляется выносливость и лёгкость во всём теле.</p><button class="program-more" type="button">Как всё устроено</button><div class="program-details"><p>4 тренировки в неделю. Коврик, резинки и гантели — по желанию.</p></div></div>
+            </article>
+            <article class="program-card reveal">
+              <img src="assets/images/program-cellulite.png" alt="Антицеллюлитный марафон">
+              <div class="program-body"><div><span>21 день</span><span>самомассаж</span></div><h3>Антицеллюлитный</h3><p>Ровная кожа, тонус, подтянутый силуэт и техники самомассажа.</p><button class="program-more" type="button">Как всё устроено</button><div class="program-details"><p>Ежедневные тренировки по 15–30 минут и короткие домашние практики.</p></div></div>
+            </article>
+            <article class="program-card reveal reveal-delay">
+              <img src="assets/images/program-belly.png" alt="Марафон Плоский живот">
+              <div class="program-body"><div><span>30 дней</span><span>без инвентаря</span></div><h3>Плоский живот</h3><p>Уже талия, крепкий пресс, ровная осанка и поддержка для спины.</p><button class="program-more" type="button">Как всё устроено</button><div class="program-details"><p>Тренировки через день по 20–40 минут, без сложного оборудования.</p></div></div>
+            </article>
+            <article class="program-card reveal">
+              <img src="assets/images/program-glutes.png" alt="Марафон Упругая попа 2.0">
+              <div class="program-body"><div><span>30 дней</span><span>4 раза в неделю</span></div><h3>Упругая попа 2.0</h3><p>Округлая форма, проработанная внутренняя поверхность бедра, без «ушек».</p><button class="program-more" type="button">Как всё устроено</button><div class="program-details"><p>Умеренные, интенсивные и силовые классы с постепенным ростом нагрузки.</p></div></div>
+            </article>
+          </div>
+          <button class="slider-arrow slider-next" data-next aria-label="Следующая программа">→</button>
+        </div>
+
+        <div class="center-cta reveal">
+          <p><b>Старт сразу после оплаты.</b><br>Доступ ко всем программам на 6 месяцев.</p>
+          <button class="button button-large js-open-checkout">Забрать пять программ <span>→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="results section-pad" id="results">
+      <div class="wrap">
+        <div class="results-head reveal"><h2 class="section-title"><span>480 000 женщин</span><br>уже прошли эти программы</h2><p>Галерею можно листать мышью, пальцем или стрелками.</p></div>
+        <div class="results-slider" data-results-slider>
+          <button class="round-arrow" data-results-prev aria-label="Назад">←</button>
+          <div class="results-viewport">
+            <div class="results-track" data-results-track>
+              <figure><img src="assets/images/result-1.png" alt="Результат участницы до и после" loading="lazy"></figure>
+              <figure><img src="assets/images/result-2.png" alt="Результат участницы до и после" loading="lazy"></figure>
+              <figure><img src="assets/images/result-3.jpg" alt="Результат участницы до и после" loading="lazy"></figure>
+              <figure><img src="assets/images/result-4.jpg" alt="Результат участницы до и после" loading="lazy"></figure>
+              <figure><img src="assets/images/result-5.jpg" alt="Результат участницы до и после" loading="lazy"></figure>
+              <figure><img src="assets/images/result-6.png" alt="Результат участницы до и после" loading="lazy"></figure>
+              <figure><img src="assets/images/result-7.png" alt="Результат участницы до и после" loading="lazy"></figure>
+              <figure><img src="assets/images/result-8.png" alt="Результат участницы до и после" loading="lazy"></figure>
+              <figure><img src="assets/images/result-9.jpg" alt="Результат участницы до и после" loading="lazy"></figure>
+              <figure><img src="assets/images/result-10.jpg" alt="Результат участницы до и после" loading="lazy"></figure>
+            </div>
+          </div>
+          <button class="round-arrow" data-results-next aria-label="Вперёд">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gifts section-pad">
+      <div class="wrap">
+        <h2 class="section-title reveal">Заберите ещё<br><span>два подарка</span></h2>
+        <div class="gift-grid">
+          <article class="gift-card reveal"><img src="assets/images/gift-breath.png" alt="Дыхание вместо диет"><div><span class="gift-label">В подарок</span><h3>Дыхание вместо диет</h3><p>Короткие занятия снимают зажимы, помогают восстанавливаться и держать ровный ритм. По 5–10 минут.</p></div></article>
+          <article class="gift-card reveal reveal-delay"><img src="assets/images/gift-kids.png" alt="Детские тренировки"><div><span class="gift-label">В подарок</span><h3>Детские тренировки</h3><p>Ребёнок занимается рядом по короткой игровой программе, пока вы тренируетесь по своей.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="goals section-pad">
+      <div class="wrap">
+        <h2 class="section-title reveal">Закройте<br><span>любую свою цель</span></h2>
+        <div class="goal-grid">
+          <article class="goal reveal"><b>01</b><h3>Похудеть и убрать лишнее</h3><p>Прогрессивная нагрузка на жиросжигание, а не «сто повторений пресса».</p></article>
+          <article class="goal reveal"><b>02</b><h3>Подтянуть всё тело</h3><p>Верх, низ и спина — последовательно по всем зонам.</p></article>
+          <article class="goal reveal"><b>03</b><h3>Убрать живот</h3><p>Талия, пресс и осанка в одном понятном маршруте.</p></article>
+          <article class="goal reveal"><b>04</b><h3>Накачать ягодицы</h3><p>Форма и объём без избыточной нагрузки.</p></article>
+          <article class="goal reveal"><b>05</b><h3>Убрать целлюлит</h3><p>Кожа, тонус и силуэт с домашними техниками ухода.</p></article>
+          <article class="goal goal-accent reveal"><b>06</b><h3>Чувствовать себя легче и сильнее</h3><p>Энергия, прямая спина и привычка двигаться без подвигов.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="wrap about-grid">
+        <div class="about-copy reveal">
+          <p class="kicker">Автор программ</p>
+          <h2 class="section-title">Катя прошла<br><span>этот путь сама</span></h2>
+          <ul class="achievement-list">
+            <li><b>01</b><span>Вице-чемпионка мира и чемпионка России по фитнес-бикини</span></li>
+            <li><b>02</b><span>Профессиональный фитнес-тренер с опытом более 15 лет</span></li>
+            <li><b>03</b><span>Мама двоих детей, вернувшая форму после родов</span></li>
+            <li><b>04</b><span>Чемпионка России и мира по жиму лёжа</span></li>
+            <li><b>05</b><span>Автор первых масштабных марафонов стройности в России</span></li>
+          </ul>
+        </div>
+        <div class="about-image reveal reveal-delay"><img src="assets/images/about.png" alt="Коллаж фотографий Екатерины Усмановой" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="checkout-section section-pad" id="form">
+      <div class="wrap checkout-grid">
+        <div class="checkout-copy reveal">
+          <p class="kicker">Всё уже собрано</p>
+          <h2 class="section-title">Осталось<br><span>начать</span></h2>
+          <p>Старт сразу после оплаты. Доступ к пяти программам и двум подаркам открывается автоматически.</p>
+          <div class="mini-countdown"><span>Акция завершится через:</span><b data-mini-countdown>10:00:00</b></div>
+        </div>
+        <div class="price-card reveal reveal-delay">
+          <div class="discount">скидка 91%</div>
+          <div class="price"><b>4 800 ₽</b><del>51 230 ₽</del></div>
+          <p>Срок доступа: 6 месяцев</p>
+          <div class="installment">Рассрочка от <b>800 ₽</b> в месяц<br><small>без процентов и переплат</small></div>
+          <ul><li>5 марафонов и курсов Кати Усмановой</li><li>5 дыхательных тренировок</li><li>Детские тренировки 3–14 лет</li></ul>
+          <button class="button button-large button-full js-open-checkout">Забрать набор <span>→</span></button>
+          <button class="support-link" type="button" data-support>Не получается оплатить?</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="installment-section section-pad">
+      <div class="wrap">
+        <h2 class="section-title reveal">Начните за <span>800 ₽</span><br>в месяц</h2>
+        <div class="steps-grid">
+          <article class="step reveal"><b>01</b><h3>Не нужно копить</h3><p>Не нужно ждать зарплаты — выбирайте удобный способ оплаты.</p></article>
+          <article class="step reveal reveal-delay"><b>02</b><h3>Без переплат</h3><p>Ровно столько, сколько указано в цене набора.</p></article>
+          <article class="step reveal"><b>03</b><h3>Оформление онлайн</h3><p>Демонстрационная форма открывается во всплывающем окне.</p></article>
+          <article class="step reveal reveal-delay"><b>04</b><h3>Доступ сразу</h3><p>В оригинальном сервисе доступ открывается после подтверждения оплаты.</p></article>
+        </div>
+        <div class="center-cta"><button class="button button-large js-open-checkout">Оформить в рассрочку <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section class="faq section-pad" id="faq">
+      <div class="wrap faq-grid">
+        <h2 class="section-title reveal">Отвечаем<br><span>на вопросы</span></h2>
+        <div class="accordion reveal">
+          <details><summary>Подойдёт, если я никогда не занималась?<i>+</i></summary><p>Да. Программы рассчитаны на разный уровень подготовки, начать можно с нуля. Каждое движение объясняется внутри занятия.</p></details>
+          <details><summary>Нужен ли зал или оборудование?<i>+</i></summary><p>Большинство занятий можно выполнять дома. Для части программ пригодятся коврик, резинки, гантели или утяжелители.</p></details>
+          <details><summary>Я живу не в России, смогу заниматься?<i>+</i></summary><p>Тренировки доступны онлайн. Возможность оплаты зависит от платёжных инструментов оригинального сервиса.</p></details>
+          <details><summary>Как получить доступ?<i>+</i></summary><p>В оригинальном сервисе после оплаты на почту приходит письмо с данными для входа на платформу.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section-pad">
+      <div class="wrap final-inner reveal">
+        <div><p class="kicker">5 программ + 2 подарка</p><h2>Верните себе тело,<br>в котором вам хорошо</h2><p><del>51 230 ₽</del> <b>4 800 ₽</b> · скидка 91%</p></div>
+        <button class="button button-light button-large js-open-checkout">Забрать набор со скидкой 91% <span>→</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div><a class="brand brand-footer" href="#top">GYMTEAM <span>× USMANOVA</span></a><p>Демонстрационная локальная копия интерфейса. Не является официальным сайтом и не принимает платежи.</p></div>
+      <div><b>Документы</b><a href="legal.html#offer">Оферта</a><a href="legal.html#privacy">Политика конфиденциальности</a><a href="legal.html#consent">Согласие на обработку данных</a></div>
+      <div><b>Связь</b><button type="button" data-support>Служба заботы</button><a href="#faq">Частые вопросы</a></div>
+    </div>
+    <div class="wrap copyright">© ООО «Онлайн Фитнес», 2020—2026 · сведения воспроизведены для демонстрации макета</div>
+  </footer>
+
+  <div class="mobile-cta"><div><small>ТОП-5 программ</small><b>4 800 ₽</b></div><button class="button js-open-checkout">Продолжить</button></div>
+
+  <div class="modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal aria-label="Закрыть">×</button>
+      <span class="modal-pill">скидка 91%</span>
+      <h2 id="modalTitle">ТОП-5 программ<br>Кати Усмановой</h2>
+      <div class="modal-price"><del>51 230 ₽</del><b>4 800 ₽</b></div>
+      <form id="demoForm">
+        <label>Имя<input name="name" autocomplete="name" placeholder="Введите ваше имя" required></label>
+        <label>Электронная почта<input name="email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+        <label>Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7 999 000-00-00" required></label>
+        <button class="button button-large button-full" type="submit">Продолжить <span>→</span></button>
+        <p class="form-note">Демонстрационная форма: данные никуда не отправляются и платежи не проводятся.</p>
+      </form>
+      <div class="form-success" id="formSuccess" hidden><span>✓</span><h3>Форма работает</h3><p>В локальной версии отправка отключена. Интерфейс и анимация подтверждения сохранены.</p><button class="button" data-close-modal>Закрыть</button></div>
+    </div>
+  </div>
+
+  <div class="support-modal" id="supportModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-support></div>
+    <div class="support-card"><button class="modal-close" data-close-support>×</button><h3>Служба заботы</h3><p>В демонстрационной версии внешние мессенджеры не подключены.</p><a href="mailto:support@gymteam.ru">support@gymteam.ru</a></div>
+  </div>
+
+  <div class="cookie" id="cookieBanner"><p>Мы используем cookie-файлы для корректной работы локальной демонстрации.</p><button type="button" id="cookieAccept">Ок</button></div>
+</body>
+</html>
